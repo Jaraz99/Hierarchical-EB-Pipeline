@@ -1,0 +1,8 @@
+pandas
+numpy
+phoebe >= 2.4
+distl
+tqdm
+astroquery
+lightkurve
+scienceplots

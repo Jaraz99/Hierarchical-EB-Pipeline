@@ -1,0 +1,10 @@
+sample_id,variant,bundle_path,q,fillout,incl_deg,teffratio,spotrelteff,spotlong_deg,spotradius_deg,spotcomponent,l3
+M0,spot0,/mnt/diskc/marioajr/literature_samples/sc-0_corregido/predictions/Model_Test/bundles/M0.json,0.1884713888168334,0.9048960447311402,57.224328605422,0.9728252986626352,1.0215595960617063,107.33561706542967,16.425941467285156,secondary,
+M1,spot0,/mnt/diskc/marioajr/literature_samples/sc-0_corregido/predictions/Model_Test/bundles/M1.json,0.2310126304626464,0.3088758175211253,68.25559150559835,0.9350300576849104,0.9923427104949952,104.8938980102539,15.094900131225586,secondary,
+M2,spot1,/mnt/diskc/marioajr/literature_samples/sc-1_corregido/predictions/Model_Test/bundles/M2.json,1.56933274269104,0.4515036833592645,72.8587517572293,0.9970664518361908,0.9752566814422609,109.57134246826172,17.308828353881836,primary,
+M3,std,/mnt/diskc/marioajr/literature_samples/std_corregido/predictions/Model_Test/bundles/M3.json,0.721235990524292,0.4621455907821655,74.08821897754429,0.9845165252155956,,,,,
+M4,std,/mnt/diskc/marioajr/literature_samples/std_corregido/predictions/Model_Test/bundles/M4.json,1.3439249468080918,0.2221256613731383,74.58512523422073,1.0035477105960349,,,,,
+M5,std,/mnt/diskc/marioajr/literature_samples/std_corregido/predictions/Model_Test/bundles/M5.json,1.2644238914092258,0.1319380402565002,72.24167512893027,0.9594684768567758,,,,,
+M6,spot0,/mnt/diskc/marioajr/literature_samples/sc-0_corregido/predictions/Model_Test/bundles/M6.json,0.7118724346160888,0.2496228276365558,73.4236974000864,0.9892773271702644,0.9753717184066772,112.11957550048828,18.15700912475586,secondary,
+M7,std,/mnt/diskc/marioajr/literature_samples/std_corregido/predictions/Model_Test/bundles/M7.json,1.2871075541633838,0.1590581417083739,64.4747383555495,0.9458010243398904,,,,,
+M8,std,/mnt/diskc/marioajr/literature_samples/std_corregido/predictions/Model_Test/bundles/M8.json,1.2639475822448731,0.1461041629314422,73.98387999317973,0.9517231976720268,,,,,
